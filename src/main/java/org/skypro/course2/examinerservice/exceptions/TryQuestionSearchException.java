@@ -4,4 +4,5 @@ public class TryQuestionSearchException extends RuntimeException {
     public TryQuestionSearchException(String stringError) {
         super(stringError);
     }
+
 }

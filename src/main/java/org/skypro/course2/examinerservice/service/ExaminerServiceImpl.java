@@ -22,7 +22,7 @@ public class ExaminerServiceImpl implements ExaminerService {
         ArrayList<Question> searchList = new ArrayList<>(questionService.getAll());
         Collection<Question> result = new ArrayList<>();
 
-        if ((amount > questionService.getAll().size())||(amount<=0)) {
+        if ((amount > questionService.getAll().size()) || (amount <= 0)) {
             throw new TryGetQuestionException();
         } else {
             for (int i = 0; i < amount; i++) {

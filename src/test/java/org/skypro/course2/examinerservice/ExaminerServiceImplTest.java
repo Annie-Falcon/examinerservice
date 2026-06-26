@@ -42,4 +42,5 @@ public class ExaminerServiceImplTest {
     void whenGetQuestions_wrongNumber() {
         assertThrows(TryGetQuestionException.class, () -> examinerServiceImplTest.getQuestions(0));
     }
+
 }

@@ -4,5 +4,6 @@ public class TryGetQuestionException extends RuntimeException {
     public TryGetQuestionException() {
         super("Указано недопустимое количество вопросов!");
     }
+
 }
 
