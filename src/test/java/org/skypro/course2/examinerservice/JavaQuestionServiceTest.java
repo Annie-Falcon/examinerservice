@@ -48,16 +48,16 @@ public class JavaQuestionServiceTest {
     void whenJavaQuestion_add_string() {
         Question result = javaQuestionOneServiceTest.add(questionTest, answerTest);
         assertEquals(questionTest + ": " + answerTest, result.toString());
-        assertEquals(javaQuestionOneServiceTest.getAll().size() ,1);
-        assertEquals(questionsTest.size() ,1);
+        assertEquals(javaQuestionOneServiceTest.getAll().size(), 1);
+        assertEquals(questionsTest.size(), 1);
     }
 
     @Test
     void whenJavaQuestion_add_question() {
         Question result = javaQuestionOneServiceTest.add(newQuestionTest);
         assertEquals(newQuestionTest, result);
-        assertEquals(javaQuestionOneServiceTest.getAll().size() ,1);
-        assertEquals(questionsTest.size() ,1);
+        assertEquals(javaQuestionOneServiceTest.getAll().size(), 1);
+        assertEquals(questionsTest.size(), 1);
     }
 
     @Test
@@ -94,6 +94,7 @@ public class JavaQuestionServiceTest {
     @Test
     void whenJavaQuestion_notEmpty_getRandom() {
         javaQuestionOneServiceTest.add(newQuestionTest);
-        assertEquals(javaQuestionOneServiceTest.getRandomQuestion(),newQuestionTest);
+        assertEquals(javaQuestionOneServiceTest.getRandomQuestion(), newQuestionTest);
     }
+
 }

@@ -8,4 +8,5 @@ import java.util.Collection;
 @Component
 public interface ExaminerService {
     Collection<Question> getQuestions(int amount);
+
 }

@@ -68,4 +68,5 @@ public class JavaQuestionService implements QuestionService {
     public Collection<Question> getAll() {
         return questions;
     }
+
 }
